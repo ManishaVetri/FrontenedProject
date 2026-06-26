@@ -1,0 +1,27 @@
+.card img{
+    max-height: 12rem;
+    
+}
+.card-container {
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 20px;
+  flex-wrap: wrap; /* Moves cards to next row if needed */
+}
+.btn{
+background-color: #7e3a3e !important;
+border-color: #681016 !important;
+
+
+}
+.btn :hover{
+   background-color: #681016 !important;
+  border-color: #4f0c10 !important;
+}
+.earrings-card,
+.earrings-card * {
+    color:#681016;
+}
+.btn-txt{
+  color: white;
+}
